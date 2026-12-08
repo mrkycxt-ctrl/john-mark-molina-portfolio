@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#F7F3EA"/>
+  <rect x="34" y="34" width="1132" height="732" rx="8" fill="none" stroke="#D4AF62" stroke-width="3" stroke-dasharray="14 12"/>
+  <circle cx="600" cy="310" r="72" fill="#E9E2D3" stroke="#D4AF62" stroke-width="3"/>
+  <path d="M560 330l28-32 24 24 22-26 42 48H560z" fill="#B9913F" opacity=".75"/>
+  <circle cx="580" cy="280" r="10" fill="#B9913F"/>
+  <text x="600" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#171717">ADD YOUR CERTIFICATE IMAGE</text>
+  <text x="600" y="510" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#766F61">Certificate placeholder 03</text>
+</svg>
